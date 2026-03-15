@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Prathosh — Aspiring Engineer</title>
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- HERO -->
+  <header class="hero" id="home">
+    <nav class="nav">
+      <div class="nav-logo">Prathosh</div>
+
+      <button class="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="#home" class="active" aria-label="Home section">Home</a></li>
+        <li><a href="#about" aria-label="About section">About</a></li>
+        <li><a href="#activities" aria-label="Activities section">Activities</a></li>
+        <li><a href="#skills" aria-label="Skills section">Skills</a></li>
+        <li><a href="#contact" aria-label="Contact section">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content">
+      <div class="avatar-wrapper">
+        <img src="pr.jpeg" alt="Prathosh photo" />
+      </div>
+      <h1>Hi, I'm Prathosh</h1>
+      <p class="subtitle">ASPIRING ENGINEER</p>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about">
+    <h2>About Me</h2>
+    <div class="about-inner">
+      <p>
+        I'm <strong>Prathosh R</strong>, a Mechanical Engineering student (2024–2028) who believes engineering is more than machines—it's about creativity, problem-solving, and growth.
+      </p>
+      <p>
+        I enjoy turning ideas into practical solutions through <strong>design, innovation, and teamwork</strong>, bringing concepts to life with a hands-on mindset.
+      </p>
+      <p>
+        Currently pursuing my bachelor's degree, I am building a strong foundation in mechanical principles through <strong>projects, workshops, and practical learning</strong>.
+      </p>
+      <p>
+        I aim to enhance my technical skills, gain industry exposure, and contribute to impactful, real-world projects while continuously learning and collaborating.
+      </p>
+    </div>
+  </section>
+
+  <!-- ACTIVITIES -->
+  <section id="activities" class="section activities-grid">
+    <h2>Activities</h2>
+    <div class="grid-container">
+      <div class="activity-card seminars">
+        <div class="card-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+        <h3>Technical </h3>
+        <p>Presented a technical paper on hydrogen fuel technology at KIT College, exploring its potential as a clean and sustainable energy source.</p>
+      </div>
+      <div class="activity-card workshops">
+        <div class="card-icon"><i class="fas fa-hands-helping"></i></div>
+        <h3>Workshops</h3>
+        <p>Participated in a hands-on workshop on IoT and Embedded Systems at KEC College, gaining exposure to sensor integration and smart device development.</p>
+      </div>
+      <div class="activity-card volunteer-card">
+        <div class="card-icon"><i class="fas fa-seedling"></i></div>
+        <h3>Volunteering</h3>
+        <p>Volunteered in tree-planting at the CRPF campus, Coimbatore, supported department and college events, and actively participated in campus environmental cleaning activities.</p>
+      </div>
+      <div class="activity-card clubs">
+        <div class="card-icon"><i class="fas fa-drum"></i></div>
+        <h3>Clubs</h3>
+        <p>Actively participated in college dance events as a member of the Dance Club and am also a member of the Health and Fitness Club, focusing on fitness, discipline, and overall well-being.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section skills-grid">
+    <h2>Skills</h2>
+    <div class="grid-container">
+      <div class="skill-card front">
+        <div class="card-icon"><i class="fab fa-html5"></i></div>
+        <h3>🌐 Frontend Web Engineering</h3>
+        <p>Building responsive and interactive websites using HTML, CSS, and JavaScript for personal projects and college assignments.</p>
+      </div>
+      <div class="skill-card git">
+        <div class="card-icon"><i class="fab fa-github"></i></div>
+        <h3>🔧 GitHub & Version Control</h3>
+        <p>Proficient in Git for version control, creating repositories, committing changes, and collaborating on academic and personal projects.</p>
+      </div>
+      <div class="skill-card autocad">
+        <div class="card-icon"><i class="fas fa-drafting-compass"></i></div>
+        <h3>🧭 CAD Design</h3>
+        <p>Proficient in AutoCAD 2D drafting and basic 3D modeling, with additional experience using Fusion 360 for design and modeling.</p>
+      </div>
+      <div class="skill-card typ">
+        <div class="card-icon"><i class="fas fa-keyboard"></i></div>
+        <h3>⌨️ Typing</h3>
+        <p>Fast and accurate typing speed of 40+ WPM, useful for documentation, report writing, and efficient communication.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-simple">
+    <h2>Contact Me</h2>
+    
+    <div class="contact-wrapper">
+      <!-- Contact Form -->
+      <div class="contact-form-card">
+        <h3>Get In Touch</h3>
+        <form class="simple-form" action="https://formspree.io/f/mwpzeejw" method="POST">
+          <div class="form-group">
+            <input type="text" name="name" placeholder="Your Name" required />
+            <input type="email" name="email" placeholder="Your Email" required />
+          </div>
+          <textarea name="message" placeholder="Tell me about your project or just say hi..." required rows="5"></textarea>
+          <input type="hidden" name="_subject" value="New message from Portfolio" />
+          <button class="simple-btn" type="submit">
+            <span>Send Message</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="contact-info-card">
+        <h3>Let's Connect</h3>
+        <p>I'm always open to new opportunities, collaborations, or just a friendly chat about engineering and design!</p>
+        
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/in/prathoshr" target="_blank" rel="noopener" class="contact-link">
+            <i class="fab fa-linkedin"></i>
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://www.instagram.com/prathosh.___" target="_blank" rel="noopener" class="contact-link">
+            <i class="fab fa-instagram"></i>
+            <span>Instagram</span>
+          </a>
+          <a href="mailto:prathoshr2007@gmail.com" class="contact-link">
+            <i class="fas fa-envelope"></i>
+            <span>prathoshr2007@gmail.com</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>© 2025 Prathosh R. All rights reserved.</p>
+    </footer>
+  </section>
+
+  <!-- Scroll to Top Button -->
+  <button id="scrollTop" title="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+  <!-- Success Popup -->
+  <div class="success-popup" id="successPopup">
+    <div class="popup-content">
+      <i class="fas fa-check-circle"></i>
+      <h3>Message Sent!</h3>
+      <p>Thanks for reaching out. I'll get back to you soon.</p>
+    </div>
+  </div>
+  <!-- Desktop View Recommendation Popup -->
+<div class="desktop-popup" id="desktopPopup">
+  <div class="desktop-popup-content">
+    <i class="fas fa-desktop"></i>
+    <h3>Best Experience</h3>
+    <p>🌟 <strong>View in Desktop</strong> for the best portfolio experience</p>
+    <button class="desktop-close" id="desktopClose">
+      <i class="fas fa-times"></i>
+    </button>
+  </div>
+</div>
+<!-- SIMPLE DESKTOP NOTICE POPUP -->
+<div class="desktop-notice-popup" id="desktopPopup">
+  <div class="desktop-notice-content">
+    <i class="fas fa-desktop"></i>
+    <p>🖥️ View in desktop for better experience</p>
+    <button class="notice-close" id="desktopClose">OK</button>
+  </div>
+</div>
+<!-- SIMPLE DESKTOP NOTICE -->
+<div class="desktop-notice-popup" id="desktopNotice">
+  <div class="desktop-notice-content">
+    <i class="fas fa-desktop"></i>
+    <p>🖥️ View in desktop for better experience</p>
+    <button class="notice-close" id="closeNotice">OK</button>
+  </div>
+</div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
